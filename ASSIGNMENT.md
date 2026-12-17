@@ -2,7 +2,7 @@
 
 **Role:** SDE Intern (AI Agents & Internal Systems)
 
-**Deadline:** Friday, 18 December 2026, 11:00 PM IST. We expect roughly 6-8 focused hours. We care more about judgment than about volume.
+**Deadline:** Saturday, 19 December 2026, 12:00 PM (noon) IST. We expect roughly 6-8 focused hours. We care more about judgment than about volume.
 
 ## 1. Context
 
